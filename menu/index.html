@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Latifa &amp; Anderson · Le Menu</title>
-<meta name="description" content="Le Menu du mariage de Latifa et Anderson, Dîner servi à table">
+<meta name="description" content="Le Menu du mariage de Latifa et Anderson, Dîner servi à table, à partir de l'entrée des mariés">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -29,7 +29,7 @@
   .ph { flex:0 0 76px; width:76px; height:76px; border-radius:14px; background:var(--photo) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><circle cx='20' cy='20' r='13' fill='none' stroke='%23B5563A' stroke-width='1.6' opacity='.55'/><circle cx='20' cy='20' r='7' fill='none' stroke='%23B5563A' stroke-width='1.3' opacity='.55'/></svg>") center/34px no-repeat; overflow:hidden; }
   .ph img { width:100%; height:100%; object-fit:cover; display:block; }
   .txt { flex:1; min-width:0; }
-  .nom { font-weight:600; font-size:15px; display:flex; justify-content:space-between; gap:12px; }
+  .nom { font-weight:600; font-size:15px; display:flex; flex-wrap:wrap; justify-content:space-between; gap:4px 12px; }
   .tag { font-size:10.5px; letter-spacing:.08em; text-transform:uppercase; color:var(--or); white-space:nowrap; align-self:center; }
   .desc { font-size:13px; color:var(--gris); margin-top:3px; line-height:1.45; }
   .note { text-align:center; font-size:12.5px; color:var(--gris); margin:26px 0 0; line-height:1.6; }
@@ -47,89 +47,97 @@
     <svg class="orn" viewBox="0 0 150 18" aria-hidden="true"><path d="M2 9h55M93 9h55" stroke="#C9A24B" stroke-width="1.2" fill="none"/><path d="M75 2l5 7-5 7-5-7z" fill="#B5563A"/><circle cx="63" cy="9" r="1.6" fill="#C9A24B"/><circle cx="87" cy="9" r="1.6" fill="#C9A24B"/></svg>
   </header>
   <h1>Le Menu</h1>
-  <p class="sous">Dîner servi à table</p>
-  <div class="apercu">Aperçu : plats d'exemple en attente du menu définitif ; boissons : liste des mariés, photos à venir.</div>
+  <p class="sous">Dîner servi à table, à partir de l'entrée des mariés</p>
+  <div class="apercu">Aperçu : plats d'exemple en attente du menu du traiteur. Les boissons sont celles choisies par les mariés.</div>
   <section>
     <h2>Entrée</h2>
     <p class="h2s">Au choix</p>
     <ul>
-      <li><div class="item"><div class="ph"></div><div class="txt"><div class="nom">Salade fraîcheur à l'avocat <span class="tag">Végétarien</span></div><div class="desc">Avocat, tomates, concombre, vinaigrette au citron vert.</div></div></div></li>
-      <li><div class="item"><div class="ph"></div><div class="txt"><div class="nom">Crevettes sautées à l'ail</div><div class="desc">Crevettes, ail, persil, pointe de piment doux.</div></div></div></li>
+      <li><div class="item"><div class="txt"><div class="nom">Salade fraîcheur à l'avocat <span class="tag">Végétarien</span></div><div class="desc">Avocat, tomates, concombre, vinaigrette au citron vert.</div></div></div></li>
+      <li><div class="item"><div class="txt"><div class="nom">Crevettes sautées à l'ail</div><div class="desc">Crevettes, ail, persil, pointe de piment doux.</div></div></div></li>
     </ul>
   </section>
   <section>
     <h2>Plats</h2>
     <p class="h2s">Service à table</p>
     <ul>
-      <li><div class="item"><div class="ph"></div><div class="txt"><div class="nom">Poulet DG</div><div class="desc">Poulet mijoté aux plantains mûrs et aux légumes.</div></div></div></li>
-      <li><div class="item"><div class="ph"></div><div class="txt"><div class="nom">Ndolé aux crevettes</div><div class="desc">Feuilles de ndolé, arachides, crevettes, accompagné de plantains et de riz.</div></div></div></li>
-      <li><div class="item"><div class="ph"></div><div class="txt"><div class="nom">Poisson braisé</div><div class="desc">Bar entier braisé, sauce épicée, bâtons de manioc et miondo.</div></div></div></li>
-      <li><div class="item"><div class="ph"></div><div class="txt"><div class="nom">Accompagnements</div><div class="desc">Riz parfumé, plantains mûrs, frites, légumes sautés.</div></div></div></li>
+      <li><div class="item"><div class="txt"><div class="nom">Poulet DG</div><div class="desc">Poulet mijoté aux plantains mûrs et aux légumes.</div></div></div></li>
+      <li><div class="item"><div class="txt"><div class="nom">Ndolé aux crevettes</div><div class="desc">Feuilles de ndolé, arachides, crevettes, accompagné de plantains et de riz.</div></div></div></li>
+      <li><div class="item"><div class="txt"><div class="nom">Poisson braisé</div><div class="desc">Bar entier braisé, sauce épicée, bâtons de manioc et miondo.</div></div></div></li>
+      <li><div class="item"><div class="txt"><div class="nom">Accompagnements</div><div class="desc">Riz parfumé, plantains mûrs, frites, légumes sautés.</div></div></div></li>
     </ul>
   </section>
   <section>
     <h2>Dessert</h2>
     <p class="h2s">Moment sucré</p>
     <ul>
-      <li><div class="item"><div class="ph"></div><div class="txt"><div class="nom">Gâteau des mariés</div><div class="desc">Partagé après la découpe, avec le toast au champagne.</div></div></div></li>
-      <li><div class="item"><div class="ph"></div><div class="txt"><div class="nom">Fruits de saison</div><div class="desc">Ananas, papaye, pastèque, mangue.</div></div></div></li>
+      <li><div class="item"><div class="txt"><div class="nom">Gâteau des mariés</div><div class="desc">Partagé après la découpe, vers 23 h, avec le toast au champagne.</div></div></div></li>
+      <li><div class="item"><div class="txt"><div class="nom">Fruits de saison</div><div class="desc">Ananas, papaye, pastèque, mangue.</div></div></div></li>
     </ul>
   </section>
   <section>
-    <h2>Les Boissons · Liqueurs</h2>
-    <p class="h2s">Servies au verre, avec ou sans glace</p>
+    <h2>Les Boissons · Whiskys</h2>
+    <p class="h2s">Servis au verre, avec glace, Schweppes Tonic ou Coca</p>
     <ul>
-      <li><div class="item"><div class="ph"></div><div class="txt"><div class="nom">Glenfiddich 12 ans</div><div class="desc">Single malt écossais, 12 ans d'âge.</div></div></div></li>
-      <li><div class="item"><div class="ph"></div><div class="txt"><div class="nom">Singleton 12 ans</div><div class="desc">Single malt écossais, 12 ans d'âge.</div></div></div></li>
-      <li><div class="item"><div class="ph"></div><div class="txt"><div class="nom">Chivas Regal 12 ans</div><div class="desc">Blended scotch, 12 ans d'âge.</div></div></div></li>
-      <li><div class="item"><div class="ph"></div><div class="txt"><div class="nom">Smirnoff Ice Black</div><div class="desc">Vodka pétillante aromatisée, en bouteille.</div></div></div></li>
+      <li><div class="item"><div class="ph"><img src="../photos/glenfiddich12.jpg" alt="Glenfiddich 12 ans"></div><div class="txt"><div class="nom">Glenfiddich 12 ans</div><div class="desc">Single malt écossais, 12 ans d'âge.</div></div></div></li>
+      <li><div class="item"><div class="ph"><img src="../photos/chivas12.jpg" alt="Chivas Regal 12 ans"></div><div class="txt"><div class="nom">Chivas Regal 12 ans</div><div class="desc">Blended scotch, 12 ans d'âge.</div></div></div></li>
+      <li><div class="item"><div class="ph"><img src="../photos/singleton12.jpg" alt="The Singleton 12 ans"></div><div class="txt"><div class="nom">The Singleton 12 ans</div><div class="desc">Single malt écossais, 12 ans d'âge.</div></div></div></li>
     </ul>
   </section>
   <section>
-    <h2>Champagne et vins mousseux</h2>
-    <p class="h2s">Pour trinquer</p>
+    <h2>Liqueur et pétillants</h2>
+    <p class="h2s">Bien frais</p>
     <ul>
-      <li><div class="item"><div class="ph"></div><div class="txt"><div class="nom">Ruinart Blanc de Blancs</div><div class="desc">Champagne, 100 % chardonnay.</div></div></div></li>
-      <li><div class="item"><div class="ph"></div><div class="txt"><div class="nom">Hugo <span class="tag">Toutes variétés</span></div><div class="desc">Pétillant aromatisé, toutes les variétés.</div></div></div></li>
-      <li><div class="item"><div class="ph"></div><div class="txt"><div class="nom">Autres vins mousseux <span class="tag">À venir</span></div><div class="desc">Liste en cours, communiquée par les mariés.</div></div></div></li>
+      <li><div class="item"><div class="ph"><img src="../photos/baileys.jpg" alt="Baileys"></div><div class="txt"><div class="nom">Baileys</div><div class="desc">Liqueur irlandaise à la crème, servie sur glace.</div></div></div></li>
+      <li><div class="item"><div class="ph"><img src="../photos/hugo.jpg" alt="Hugo"></div><div class="txt"><div class="nom">Hugo</div><div class="desc">Pétillant au sureau et à la menthe.</div></div></div></li>
+      <li><div class="item"><div class="ph"><img src="../photos/secco_rose.jpg" alt="Secco Rosé"></div><div class="txt"><div class="nom">Secco Rosé</div><div class="desc">Pétillant rosé, léger et fruité.</div></div></div></li>
+      <li><div class="item"><div class="ph"><img src="../photos/smirnoff_ice_black.jpg" alt="Smirnoff Ice Black"></div><div class="txt"><div class="nom">Smirnoff Ice Black</div><div class="desc">Vodka pétillante, en bouteille.</div></div></div></li>
+      <li><div class="item"><div class="ph"><img src="../photos/booster_cola.jpg" alt="Booster Whisky Cola"></div><div class="txt"><div class="nom">Booster Whisky Cola</div><div class="desc">Mix whisky-cola, en bouteille.</div></div></div></li>
     </ul>
   </section>
   <section>
     <h2>Vins rouges</h2>
     <p class="h2s">Servis à table</p>
     <ul>
-      <li><div class="item"><div class="ph"></div><div class="txt"><div class="nom">Sélection de vins rouges <span class="tag">À venir</span></div><div class="desc">Liste en cours, communiquée par les mariés.</div></div></div></li>
+      <li><div class="item"><div class="ph"><img src="../photos/baron_de_lestac.jpg" alt="Baron de Lestac"></div><div class="txt"><div class="nom">Baron de Lestac</div><div class="desc">Bordeaux rouge.</div></div></div></li>
+      <li><div class="item"><div class="ph"><img src="../photos/jp_chenet.jpg" alt="JP Chenet"></div><div class="txt"><div class="nom">JP Chenet</div><div class="desc">Rouge de France, souple et fruité.</div></div></div></li>
+      <li><div class="item"><div class="ph"><img src="../photos/don_simon.jpg" alt="Don Simón Tinto"></div><div class="txt"><div class="nom">Don Simón Tinto</div><div class="desc">Rouge d'Espagne, léger.</div></div></div></li>
+    </ul>
+  </section>
+  <section>
+    <h2>Le moment du gâteau</h2>
+    <p class="h2s">Vers 23 h</p>
+    <ul>
+      <li><div class="item"><div class="ph"><img src="../photos/ruinart_bdb.jpg" alt="Ruinart Blanc de Blancs"></div><div class="txt"><div class="nom">Ruinart Blanc de Blancs <span class="tag">Découpe du gâteau</span></div><div class="desc">Champagne, 100 % chardonnay. Ouvert à la découpe du gâteau, pour le toast des mariés.</div></div></div></li>
     </ul>
   </section>
   <section>
     <h2>Bières</h2>
     <p class="h2s">Bien fraîches</p>
     <ul>
-      <li><div class="item"><div class="ph"></div><div class="txt"><div class="nom">33 Export</div><div class="desc">Bière blonde.</div></div></div></li>
-      <li><div class="item"><div class="ph"></div><div class="txt"><div class="nom">Castel</div><div class="desc">Bière blonde.</div></div></div></li>
-      <li><div class="item"><div class="ph"></div><div class="txt"><div class="nom">Kadji</div><div class="desc">Bière blonde.</div></div></div></li>
-      <li><div class="item"><div class="ph"></div><div class="txt"><div class="nom">Isenbeck</div><div class="desc">Bière blonde.</div></div></div></li>
-      <li><div class="item"><div class="ph"></div><div class="txt"><div class="nom">Beaufort Light</div><div class="desc">Bière blonde légère.</div></div></div></li>
-      <li><div class="item"><div class="ph"></div><div class="txt"><div class="nom">Guinness</div><div class="desc">Stout.</div></div></div></li>
-    </ul>
-  </section>
-  <section>
-    <h2>Sodas et énergisants</h2>
-    <p class="h2s">Bien frais</p>
-    <ul>
-      <li><div class="item"><div class="ph"></div><div class="txt"><div class="nom">Coca-Cola</div></div></div></li>
-      <li><div class="item"><div class="ph"></div><div class="txt"><div class="nom">Fanta</div></div></div></li>
-      <li><div class="item"><div class="ph"></div><div class="txt"><div class="nom">Booster Cola</div><div class="desc">Boisson énergisante.</div></div></div></li>
+      <li><div class="item"><div class="ph"><img src="../photos/33export.jpg" alt="33 Export"></div><div class="txt"><div class="nom">33 Export</div><div class="desc">Bière blonde.</div></div></div></li>
+      <li><div class="item"><div class="ph"><img src="../photos/castel.jpg" alt="Castel"></div><div class="txt"><div class="nom">Castel</div><div class="desc">Bière blonde.</div></div></div></li>
+      <li><div class="item"><div class="ph"><img src="../photos/mutzig.jpg" alt="Mützig"></div><div class="txt"><div class="nom">Mützig</div><div class="desc">Bière blonde de caractère.</div></div></div></li>
+      <li><div class="item"><div class="ph"><img src="../photos/guinness_alt.jpg" alt="Guinness"></div><div class="txt"><div class="nom">Guinness</div><div class="desc">Stout.</div></div></div></li>
+      <li><div class="item"><div class="ph"><img src="../photos/guinness_smooth.jpg" alt="Guinness Smooth"></div><div class="txt"><div class="nom">Guinness Smooth</div><div class="desc">Stout plus douce.</div></div></div></li>
+      <li><div class="item"><div class="ph"><img src="../photos/kadji.jpg" alt="Kadji"></div><div class="txt"><div class="nom">Kadji</div><div class="desc">Bière blonde.</div></div></div></li>
+      <li><div class="item"><div class="ph"><img src="../photos/isenbeck.jpg" alt="Isenbeck"></div><div class="txt"><div class="nom">Isenbeck</div><div class="desc">Bière blonde.</div></div></div></li>
+      <li><div class="item"><div class="ph"><img src="../photos/heineken.jpg" alt="Heineken"></div><div class="txt"><div class="nom">Heineken</div><div class="desc">Bière blonde, en canette.</div></div></div></li>
+      <li><div class="item"><div class="ph"><img src="../photos/budweiser.jpg" alt="Budweiser"></div><div class="txt"><div class="nom">Budweiser</div><div class="desc">Bière blonde, en canette.</div></div></div></li>
     </ul>
   </section>
   <section>
     <h2>Sans alcool</h2>
     <p class="h2s">Pour tous</p>
     <ul>
-      <li><div class="item"><div class="ph"></div><div class="txt"><div class="nom">Malta Guinness</div><div class="desc">Boisson maltée.</div></div></div></li>
-      <li><div class="item"><div class="ph"></div><div class="txt"><div class="nom">Jus d'ananas</div></div></div></li>
-      <li><div class="item"><div class="ph"></div><div class="txt"><div class="nom">Jus de pamplemousse</div></div></div></li>
-      <li><div class="item"><div class="ph"></div><div class="txt"><div class="nom">Eaux</div><div class="desc">Plate et gazeuse.</div></div></div></li>
+      <li><div class="item"><div class="ph"><img src="../photos/top_ananas.jpg" alt="Top ananas"></div><div class="txt"><div class="nom">Top ananas</div><div class="desc">Jus pétillant à l'ananas.</div></div></div></li>
+      <li><div class="item"><div class="ph"><img src="../photos/top_pamplemousse.jpg" alt="Top pamplemousse"></div><div class="txt"><div class="nom">Top pamplemousse</div><div class="desc">Jus pétillant au pamplemousse.</div></div></div></li>
+      <li><div class="item"><div class="ph"><img src="../photos/top_orange.jpg" alt="Top orange"></div><div class="txt"><div class="nom">Top orange</div><div class="desc">Jus pétillant à l'orange.</div></div></div></li>
+      <li><div class="item"><div class="ph"><img src="../photos/top_grenadine.jpg" alt="Top grenadine"></div><div class="txt"><div class="nom">Top grenadine</div><div class="desc">Jus pétillant à la grenadine.</div></div></div></li>
+      <li><div class="item"><div class="ph"><img src="../photos/coca_cola.jpg" alt="Coca-Cola"></div><div class="txt"><div class="nom">Coca-Cola</div></div></div></li>
+      <li><div class="item"><div class="ph"><img src="../photos/schweppes_tonic.jpg" alt="Schweppes Tonic"></div><div class="txt"><div class="nom">Schweppes Tonic</div></div></div></li>
+      <li><div class="item"><div class="ph"><img src="../photos/malta_guinness.jpg" alt="Malta Guinness"></div><div class="txt"><div class="nom">Malta Guinness</div><div class="desc">Boisson maltée.</div></div></div></li>
+      <li><div class="item"><div class="ph"><img src="../photos/eau.jpg" alt="Eau"></div><div class="txt"><div class="nom">Eau</div><div class="desc">Eau minérale plate.</div></div></div></li>
     </ul>
   </section>
   <p class="merci">Bon appétit, et merci d'être là.</p>
